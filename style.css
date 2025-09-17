@@ -1,0 +1,100 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background-color: #1e1e2f;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container do chat */
+#chat {
+    background-color: #2a2a3d;
+    padding: 20px;
+    border-radius: 15px;
+    width: 350px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Inputs de nome e mensagem */
+#name, #message {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background-color: #3b3b55;
+    color: #fff;
+}
+
+/* Placeholder mais claro */
+#name::placeholder, #message::placeholder {
+    color: #b0b0c3;
+}
+
+/* Botão de enviar */
+button {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: #6c63ff;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #5750d6;
+}
+
+/* Área de mensagens */
+#messages {
+    background-color: #1f1f2e;
+    border-radius: 10px;
+    padding: 10px;
+    height: 250px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Balões de mensagem */
+#messages p {
+    background-color: #3b3b55;
+    padding: 8px 12px;
+    border-radius: 15px;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+/* Mensagens enviadas pelo usuário */
+#messages p.self {
+    background-color: #6c63ff;
+    align-self: flex-end;
+}
+
+/* Scroll personalizado */
+#messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+#messages::-webkit-scrollbar-thumb {
+    background-color: #6c63ff;
+    border-radius: 3px;
+}
+
